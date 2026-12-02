@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Github",
+    "icon": "/images/icon/github.png",
+    "tip": "去 Github 看看",
+    "url": "https://github.com/wx-Dragon"
+  },
+  {
+    "name": "BiliBili",
+    "icon": "/images/icon/bilibili.png",
+    "tip": "(゜-゜)つロ 干杯 ~",
+    "url": "https://space.bilibili.com/573910268"
+  },
+  {
+    "name": "QQ",
+    "icon": "/images/icon/qq.png",
+    "tip": "有什么事吗",
+    "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=AsKejGva%2BQO9N%2Ffj46ksUo7YIKGVzRiZoRj4%2FJB1F8aXVfDWgDEaUzldY4L1m6oA&busi_data=eyJncm91cENvZGUiOiIxMzkzMDM4MzIiLCJ0b2tlbiI6IldJSHdCNXBwdHQrV00yZm9Ic3NjSmpHTDlqd0dvM0FpVUhnN1NqeGFFSjRxSFJ3T05xVUJzY0hyWGp2U3JaZTciLCJ1aW4iOiIzMTk5MzAwMDM1In0%3D&data=64zOhy91i-pE5dCKConYoIPgZdRPtdvfARiI9LZEECH-bhan1OeUmuOSuBo_6B7l4QlYvEbC3qJwFyegWVFShw&svctype=4&tempid=h5_group_info"
+  },
+  {
+    "name": "Email",
+    "icon": "/images/icon/email.png",
+    "tip": "来封 Email ~",
+    "url": "mailto:huazixianjj@qq.com"
+  }
+]
